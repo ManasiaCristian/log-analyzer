@@ -1,0 +1,10 @@
+2026-12-20 13:58:02 INFO web Server started
+2026-12-20 14:01:40 INFO login User 118 signed in
+2026-12-20 14:03:11 ERROR payment Timeout after 3000 ms
+2026-12-20 14:03:15 WARN payment Trying again
+2026-12-20 14:03:18 ERROR payment Timeout after 3000 ms
+2026-12-20 14:20:09 INFO orders Order 5521 created
+this line is broken on purpose
+2026-12-20 15:12:47 ERROR login Database connection lost
+2026-12-20 15:12:52 INFO login Database connection restored
+2026-12-20 15:40:30 INFO orders Order 5522 created
